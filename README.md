@@ -2,6 +2,10 @@
 ### Data Analyst | Operations Analyst | Data-Driven Strategist
 
 <p align="center">
+  <img src="./github-banner.png" width="100%" alt="Anshul Silhare Banner">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/anshul-silhare"><img src="https://img.shields.io/badge/LinkedIn-Anshul%20Silhare-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://anshulsilhare.github.io/"><img src="https://img.shields.io/badge/Portfolio-anshulsilhare.github.io-0d9488?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio Website"></a>
   <a href="mailto:anshul.silhare@gmail.com"><img src="https://img.shields.io/badge/Email-anshul.silhare@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
