@@ -1,9 +1,5 @@
-[# Hi, I'm Anshul Silhare! 👋
+# Hi, I'm Anshul Silhare! 👋
 ### Data Analyst | Operations Analyst | Data-Driven Strategist
-
-<p align="center">
-  <img src="./github-banner.png" width="100%" alt="Anshul Silhare Banner">
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anshul-silhare"><img src="https://img.shields.io/badge/LinkedIn-Anshul%20Silhare-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -46,14 +42,14 @@ Today, I apply that same **scientific rigor** to solve business problems, treati
 
 ### 🤖 ML & Predictive Intelligence
 
-#### 📦 [DataCo Supply Chain: AI Delivery Risk Predictor](https://github.com/AnshulSilhare/ai-dataco-supply-chain) | [🚀 Live Demo](https://anshulsilhare-ai-dataco-supply-chain.hf.space)
+#### 📦 [DataCo Supply Chain: AI Delivery Risk Predictor](https://github.com/AnshulSilhare/ai-dataco-supply-chain) | [🚀 Live Demo](https://ai-dataco-supply-chain.onrender.com/)
 *End-to-end Machine Learning web application to predict global shipping delays before they occur.*
 - **The Challenge:** Delays in global supply chains lead to stockouts and increased inventory holding costs.
-- **The Methodology:** Engineered a Random Forest classifier on 180,000+ records using Python and Scikit-Learn; processed 240+ features via One-Hot Encoding and StandardScaler, deployed via Streamlit & Gradio on Hugging Face Spaces.
+- **The Methodology:** Engineered a Random Forest classifier on 180,000+ records using Python and Scikit-Learn; one-hot encoded into 239 features, then pruned to the 4 strongest delay drivers; deployed as a FastAPI web app on Render.
 - **The Outcome:** Delivered a production-ready dashboard providing real-time, probability-based delay risk percentages for both individual and bulk order uploads.
-- **Metrics:** **180K+** records trained on | **80%** precision score | **240+** engineered features.
+- **Metrics:** **180K+** records trained on | **71.9%** ROC-AUC | **239 → 4** features after pruning.
 
-#### 📊 [US Data Analyst Job Market Analysis](https://github.com/AnshulSilhare/us-data-jobs-analysis) | [🚀 Live Demo](https://anshul-job-market.streamlit.app)
+#### 📊 [US Data Analyst Job Market Analysis](https://github.com/AnshulSilhare/us-data-jobs-analysis)
 *Comprehensive Python analysis of 100,000+ US job postings to replace subjective career advice with empirical market intelligence.*
 - **The Challenge:** Finding high-yield skill pairings and salary-maximizing skill paths in a crowded data job market.
 - **The Methodology:** Processed 785,000+ raw records using Python and Pandas; engineered time-series aggregations and ROI models visualized with Matplotlib and Seaborn.
@@ -104,7 +100,7 @@ Today, I apply that same **scientific rigor** to solve business problems, treati
 #### 🏍️ [Rapido Logistics: Revenue Leakage & Loss Analytics](https://github.com/AnshulSilhare/Rapido_Logistics_Analytics_SQL)
 *Analyzing logistics bookings to recover lost revenue.*
 - **The Challenge:** Identifying revenue leakages and operational inefficiencies in shift schedules.
-- **The Methodology:** Designed an operational MySQL database backend with 8 normalized entities (3NF). Analyzed 30,000+ bookings in SQL.
+- **The Methodology:** Designed a MySQL star schema with 8 tables (2 fact, 6 dimension). Analyzed 30,000+ bookings in SQL.
 - **The Outcome:** Identified ₹251.9K in revenue leakage and flagged a 20% lead time spike in night shifts.
 - **Metrics:** **30K+** Bookings Analyzed | **₹251.9K** Leakage Identified | **20%** Night Shift TAT Lag.
 
@@ -117,10 +113,11 @@ Today, I apply that same **scientific rigor** to solve business problems, treati
 
 ## 📜 Certifications & Credentials
 - 🎓 **Post Graduate Diploma in Management (PGDM) — Research & Business Analytics** | WeSchool Mumbai ('27)
-- 🏆 **Supply Chain Management Specialization** (Rutgers University)
+- 🏆 **Supply Chain Management & Supply Chain Analytics Specializations** (Rutgers University)
+- ⚙️ **Six Sigma Green Belt Specialization** (Kennesaw State University)
 - 📊 **Power BI Certifications** (Microsoft) — *Data Analysis, Data Modeling, and Visualization*
 - 🗄️ **SQL Foundations** (Microsoft)
-- 🧠 **Google Advanced Data Analytics Professional Certificate** *(In Progress — 5/7 courses complete)*
+- 🧠 **Google Advanced Data Analytics Professional Certificate** (Google)
 - 📈 **Fundamentals of Visualization with Tableau** (University of California, Davis)
 - 🎯 **Foundations of Business Strategy** (University of Virginia)
 - 🐍 **Python Programming (Intro + Intermediate)** (DataCamp)
@@ -138,9 +135,8 @@ Today, I apply that same **scientific rigor** to solve business problems, treati
 ---
 
 ## 📫 Let's Connect!
-I am actively seeking **Summer 2026 Internships** in **Operations Analytics, Supply Chain Analysis, or Business Analytics**.
+I recently completed an **Analytics Internship in the Supply Chain Department at Nerolac Nerofix** (May–Jul 2026) and am seeking **full-time roles from 2027** in **Supply Chain & Operations Analytics, Business Analytics, or Analytics Consulting**.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anshul-silhare"><img src="https://img.shields.io/badge/LinkedIn-Anshul_Silhare-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
-](https://github.com/microsoft/markitdown)
